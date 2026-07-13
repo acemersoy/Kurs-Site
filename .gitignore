@@ -1,0 +1,12 @@
+# Kuruluma özel veriler — şablon paketine dahil edilmez
+veri/config.json
+veri/kullanici.json
+veri/girisler.json
+veri/basvuru-ayar.json
+veri/basvurular/
+onbellek/*.html
+yukleme/
+
+# Sistem
+.DS_Store
+Thumbs.db

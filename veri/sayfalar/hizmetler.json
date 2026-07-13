@@ -1,0 +1,33 @@
+{
+    "baslik": "Eğitimlerimiz",
+    "sablon": "hizmetler",
+    "aktif": true,
+    "menude": true,
+    "sira": 3,
+    "bloklar": {
+        "ust_baslik": "Eğitimlerimiz",
+        "giris": "Kurumumuzda verilen tüm eğitimler MEB müfredatına uygun olarak, deneyimli eğitmenler eşliğinde yürütülür.",
+        "hizmetler": [
+            {
+                "resim": "images/gallery/7.jpg",
+                "baslik": "B Sınıfı Ehliyet",
+                "metin": "Otomobil ehliyeti için teorik dersler, e-sınav hazırlık ve direksiyon eğitiminin tamamı kurumumuzda. Sınav güzergâhlarında bol pratik imkânı."
+            },
+            {
+                "resim": "images/gallery/8.jpg",
+                "baslik": "A / A1 / A2 Motosiklet",
+                "metin": "Motosiklet ehliyeti eğitimlerimiz güvenli sürüş teknikleri ve koruyucu ekipman bilinciyle birlikte verilir."
+            },
+            {
+                "resim": "images/gallery/9.jpg",
+                "baslik": "SRC Belgeleri",
+                "metin": "Yük ve yolcu taşımacılığı için SRC 1-2-3-4 mesleki yeterlilik eğitimleri ve sınav hazırlığı."
+            },
+            {
+                "resim": "images/gallery/10.jpg",
+                "baslik": "Direksiyon Dersi",
+                "metin": "Ehliyeti olup direksiyona güveni olmayanlar için özel direksiyon dersleri ve sınava hazırlık paketleri."
+            }
+        ]
+    }
+}

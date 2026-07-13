@@ -1,0 +1,13 @@
+{
+    "baslik": "E-Sınav",
+    "sablon": "icerik",
+    "aktif": true,
+    "menude": true,
+    "sira": 7,
+    "bloklar": {
+        "ust_baslik": "E-Sınav / Deneme Sınavı",
+        "govde": "<p>Kursiyerlerimiz, kurumumuzun sunduğu online sınav hazırlık sistemiyle gerçek sınav formatında sınırsız deneme sınavı çözebilir.</p><p>Kaydınız tamamlandıktan sonra size iletilen bilgilerle sisteme giriş yapabilir, konu konu eksiklerinizi görebilir ve sınava tam hazır şekilde girebilirsiniz.</p>",
+        "buton_metin": "E-Sınav Sistemine Git",
+        "resim": "images/resource/esinav.jpg"
+    }
+}

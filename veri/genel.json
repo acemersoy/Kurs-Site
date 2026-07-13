@@ -1,0 +1,20 @@
+{
+    "bloklar": {
+        "ust_iletisim_metni": "Bizimle İletişime Geçin",
+        "footer_hakkinda_baslik": "Hakkımızda",
+        "footer_hakkinda_metin": "Kurumumuz, deneyimli eğitmen kadrosu ve modern eğitim araçlarıyla adaylarını hem teorik hem de uygulamalı sınavlara en iyi şekilde hazırlar.",
+        "footer_linkler_baslik": "Sayfalar",
+        "footer_hizmetler_baslik": "Eğitimlerimiz",
+        "footer_hizmetler": [
+            "B Sınıfı Ehliyet",
+            "A / A1 / A2 Motosiklet",
+            "SRC Belgeleri",
+            "Direksiyon Dersi",
+            "E-Sınav Hazırlık"
+        ],
+        "bulten_baslik": "Haber Bültenine Kayıt Ol",
+        "cagri_baslik": "<span class=\"theme_color\">Hemen</span> Kayıt Olun",
+        "cagri_metin": "Yeni dönem kayıtlarımız başladı. Kontenjanlar dolmadan yerinizi ayırtın.",
+        "takip_metni": "Bizi Takip Edin"
+    }
+}

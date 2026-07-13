@@ -1,0 +1,11 @@
+{
+    "baslik": "Gizlilik Politikası",
+    "sablon": "icerik",
+    "aktif": true,
+    "menude": false,
+    "sira": 90,
+    "bloklar": {
+        "ust_baslik": "Gizlilik Politikası ve KVKK Aydınlatma Metni",
+        "govde": "<p>Bu metni kurumunuzun KVKK aydınlatma metniyle değiştirin. Başvuru formu üzerinden toplanan kişisel veriler (kimlik, iletişim ve evrak bilgileri) yalnızca kurs kayıt işlemlerinin yürütülmesi amacıyla işlenir ve üçüncü kişilerle paylaşılmaz.</p><p>Düzenlemek için giriş yaptıktan sonra metnin üzerindeki kalem simgesine tıklayın.</p>"
+    }
+}

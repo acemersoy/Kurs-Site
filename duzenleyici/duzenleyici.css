@@ -1,0 +1,125 @@
+/* Yerinde düzenleme arayüzü — yalnızca giriş yapılınca yüklenir. */
+
+/* Üst çubuk */
+#ks-cubuk {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 99999;
+    background: #1b2033;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 0 16px;
+    height: 44px;
+    font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+    font-size: 13px;
+    box-shadow: 0 2px 10px rgba(0,0,0,.3);
+}
+body.ks-duzenleme { padding-top: 44px; }
+body.ks-duzenleme .main-header { top: 44px; }
+body.ks-duzenleme .sticky-header { top: 44px; }
+#ks-cubuk .ks-rozet {
+    background: #ff5e14;
+    border-radius: 4px;
+    padding: 3px 8px;
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: .5px;
+}
+#ks-cubuk a {
+    color: #cdd2e4;
+    text-decoration: none;
+}
+#ks-cubuk a:hover { color: #fff; }
+#ks-cubuk .ks-sag { margin-left: auto; display: flex; align-items: center; gap: 14px; }
+#ks-kaydet {
+    background: #2ea44f;
+    color: #fff;
+    border: 0;
+    border-radius: 6px;
+    padding: 7px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    opacity: .45;
+    pointer-events: none;
+}
+#ks-kaydet.ks-aktif { opacity: 1; pointer-events: auto; }
+#ks-kaydet.ks-aktif:hover { background: #279043; }
+#ks-durum { font-size: 12px; color: #9aa0b5; }
+
+/* Düzenlenebilir öğe vurgusu */
+.ks-vurgu {
+    outline: 1.5px dashed rgba(255, 94, 20, .75) !important;
+    outline-offset: 2px;
+    position: relative;
+}
+[contenteditable="true"].ks-duzenleniyor {
+    outline: 2px solid #2ea44f !important;
+    outline-offset: 2px;
+    cursor: text;
+    min-width: 30px;
+    min-height: 1em;
+}
+
+/* Kalem ikonu */
+.ks-kalem {
+    position: absolute;
+    z-index: 99990;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #ff5e14;
+    color: #fff !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,.35);
+    border: 2px solid #fff;
+    transition: transform .12s;
+}
+.ks-kalem:hover { transform: scale(1.15); }
+.ks-kalem svg { width: 12px; height: 12px; fill: #fff; }
+.ks-kalem.ks-gorsel-kalem { background: #2563eb; }
+
+/* Liste öğesi araç çubuğu (ekle / sil) */
+.ks-oge-arac {
+    position: absolute;
+    z-index: 99990;
+    display: flex;
+    gap: 4px;
+}
+.ks-oge-arac button {
+    width: 24px;
+    height: 24px;
+    border-radius: 4px;
+    border: 0;
+    color: #fff;
+    font-size: 14px;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0,0,0,.3);
+}
+.ks-oge-arac .ks-ekle { background: #2ea44f; }
+.ks-oge-arac .ks-sil { background: #d64545; }
+
+/* Bildirim */
+#ks-bildirim {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 999999;
+    background: #1b2033;
+    color: #fff;
+    border-radius: 8px;
+    padding: 12px 22px;
+    font-family: system-ui, sans-serif;
+    font-size: 14px;
+    box-shadow: 0 8px 30px rgba(0,0,0,.4);
+    display: none;
+}
+#ks-bildirim.ks-goster { display: block; }
+#ks-bildirim.ks-hata { background: #b42318; }

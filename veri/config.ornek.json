@@ -1,0 +1,23 @@
+{
+    "site_adi": "Örnek Sürücü Kursu",
+    "slogan": "Güvenli sürüşün adresi",
+    "tema_adi": "cizgi",
+    "tema_rengi": "default",
+    "logo": "images/logo.png",
+    "logo_kucuk": "images/logo-small.png",
+    "telefon": "0 (312) 000 00 00",
+    "whatsapp": "0 (500) 000 00 00",
+    "eposta": "info@ornekkurs.com",
+    "adres": "Örnek Mahallesi, Örnek Caddesi No:1",
+    "adres_ilce": "Yenimahalle / Ankara",
+    "harita_embed": "",
+    "instagram": "",
+    "facebook": "",
+    "youtube": "",
+    "twitter": "",
+    "kurum_turu": "MTSK",
+    "gokweb_url": "",
+    "gokweb_anahtar": "",
+    "esinav_url": "https://esinavtest.com",
+    "basvuru_eposta_bildirim": ""
+}

@@ -1,0 +1,11 @@
+{
+    "baslik": "İletişim",
+    "sablon": "iletisim",
+    "aktif": true,
+    "menude": true,
+    "sira": 9,
+    "bloklar": {
+        "ust_baslik": "İletişim",
+        "giris": "Sorularınız için bize telefon, WhatsApp veya e-posta ile ulaşabilir, dilerseniz kurumumuzu ziyaret edebilirsiniz."
+    }
+}

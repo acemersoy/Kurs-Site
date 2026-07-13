@@ -1,0 +1,226 @@
+{
+    "baslik": "Anasayfa",
+    "sablon": "anasayfa",
+    "aktif": true,
+    "menude": true,
+    "sira": 1,
+    "bloklar": {
+        "slider": [
+            {
+                "resim": "images/main-slider/image-3.jpg",
+                "ust_baslik": "Örnek Sürücü Kursu",
+                "baslik": "<span class=\"theme_color\">B Sınıfı</span> Ehliyet",
+                "alt_metin": "Deneyimli eğitmenler, modern araç filosu",
+                "buton_metin": "Hemen Başvur",
+                "buton_url": "basvuru"
+            },
+            {
+                "resim": "images/main-slider/image-6.jpg",
+                "ust_baslik": "Örnek Sürücü Kursu",
+                "baslik": "<span class=\"theme_color\">SRC</span> Belgeleri",
+                "alt_metin": "SRC 1-2-3-4 eğitimlerinde uzman kadro",
+                "buton_metin": "Hemen Başvur",
+                "buton_url": "basvuru"
+            },
+            {
+                "resim": "images/main-slider/image-7.jpg",
+                "ust_baslik": "Örnek Sürücü Kursu",
+                "baslik": "<span class=\"theme_color\">E-Sınav</span> Hazırlık",
+                "alt_metin": "Gerçek sınav formatında sınırsız deneme",
+                "buton_metin": "Deneme Sınavına Gir",
+                "buton_url": "e-sinav"
+            }
+        ],
+        "tanitim_resim_buyuk": "images/resource/success-1.jpg",
+        "tanitim_resim_kucuk": "images/resource/success-2.jpg",
+        "tanitim_ust": "Örnek Sürücü Kursu",
+        "tanitim_yil_gorsel": "images/resource/year.png",
+        "tanitim_yil_metin": "20 Yıldır<strong>Sizlerle</strong><span>Birlikteyiz</span>",
+        "tanitim_metin": "Kurumumuz, ilk günden bu yana binlerce kursiyerini başarıyla ehliyetine kavuşturdu. Alanında uzman eğitmen kadromuz, tam donanımlı dersliklerimiz ve modern araç filomuzla sizi hem teorik hem de direksiyon sınavına en iyi şekilde hazırlıyoruz.",
+        "sayaclar": [
+            {
+                "deger": "5000",
+                "etiket": "Mezun Kursiyer"
+            },
+            {
+                "deger": "20",
+                "etiket": "Yıllık Deneyim"
+            },
+            {
+                "deger": "15",
+                "etiket": "Eğitim Aracı"
+            },
+            {
+                "deger": "98",
+                "etiket": "Başarı Oranı %"
+            }
+        ],
+        "hizmetler_ust": "Sunduğumuz Eğitimler ve Hizmetler",
+        "hizmetler_baslik": "<span class=\"theme_color\">Eğitimlerimiz</span>",
+        "hizmetler": [
+            {
+                "baslik": "B Sınıfı Ehliyet",
+                "metin": "Otomobil ehliyeti için teorik ve uygulamalı eğitimin tamamı kurumumuzda.",
+                "url": "hizmetler"
+            },
+            {
+                "baslik": "A / A1 / A2 Motosiklet",
+                "metin": "Motosiklet ehliyeti eğitimleri güvenli sürüş teknikleriyle birlikte.",
+                "url": "hizmetler"
+            },
+            {
+                "baslik": "SRC Belgeleri",
+                "metin": "SRC 1-2-3-4 mesleki yeterlilik eğitimleri ve sınav hazırlığı.",
+                "url": "hizmetler"
+            },
+            {
+                "baslik": "Direksiyon Dersi",
+                "metin": "Sınava hazırlık ve özel direksiyon dersleriyle özgüveninizi artırın.",
+                "url": "hizmetler"
+            },
+            {
+                "baslik": "E-Sınav Hazırlık",
+                "metin": "Gerçek sınav formatında sınırsız online deneme sınavı imkânı.",
+                "url": "e-sinav"
+            },
+            {
+                "baslik": "Psikoteknik Değerlendirme",
+                "metin": "Profesyonel sürücüler için psikoteknik rapor süreçlerinde destek.",
+                "url": "hizmetler"
+            }
+        ],
+        "sss_ust": "Sen de soru sor...",
+        "sss_baslik": "<span class=\"theme_color\">Soru</span> Cevap",
+        "sss": [
+            {
+                "soru": "Ehliyet almak için hangi evraklar gerekli?",
+                "cevap": "Kimlik, öğrenim belgesi, sağlık raporu ve biyometrik fotoğraf ile kaydınızı hemen yapabiliyoruz. Başvuru formumuzdan evraklarınızı online da iletebilirsiniz."
+            },
+            {
+                "soru": "Sınavlara nasıl hazırlanıyorum?",
+                "cevap": "Teorik derslerin yanında e-sınav sistemimizle gerçek sınav formatında sınırsız deneme çözebilirsiniz."
+            },
+            {
+                "soru": "Direksiyon dersleri nasıl işliyor?",
+                "cevap": "MEB müfredatına uygun sürelerde, deneyimli usta öğreticiler eşliğinde ve sınav güzergâhlarında pratik yaparsınız."
+            }
+        ],
+        "yorumlar_ust": "Referans",
+        "yorumlar_baslik": "<span class=\"theme_color\">Kursiyerlerimiz</span> Neler Söylüyor",
+        "yorumlar": [
+            {
+                "metin": "Hem teorik derslerde hem direksiyonda çok ilgililerdi. İlk girişimde ehliyetimi aldım, herkese tavsiye ederim.",
+                "resim": "images/resource/author-2.jpg",
+                "ad": "Ayşe K.",
+                "unvan": "B Sınıfı Kursiyeri"
+            },
+            {
+                "metin": "SRC belgemi buradan aldım. Ders programı çalışma saatlerime göre ayarlandı, sınav hazırlık sistemi çok faydalıydı.",
+                "resim": "images/resource/author-4.jpg",
+                "ad": "Mehmet D.",
+                "unvan": "SRC 4 Kursiyeri"
+            },
+            {
+                "metin": "Direksiyon korkumu bu kursta yendim. Sabırlı eğitmenlerim sayesinde sınavı ilk seferde geçtim.",
+                "resim": "images/resource/author-6.jpg",
+                "ad": "Zeynep A.",
+                "unvan": "B Sınıfı Kursiyeri"
+            }
+        ],
+        "galeri_ust": "Bizimle bağlantıda kalın.",
+        "galeri_baslik": "<span class=\"theme_color\">Kurumumuzdan</span> Kareler",
+        "galeri": [
+            {
+                "resim": "images/gallery/7.jpg",
+                "baslik": "Modern Dersliklerimiz",
+                "kategori": "Eğitim"
+            },
+            {
+                "resim": "images/gallery/8.jpg",
+                "baslik": "Araç Filomuz",
+                "kategori": "Direksiyon"
+            },
+            {
+                "resim": "images/gallery/9.jpg",
+                "baslik": "E-Sınav Salonumuz",
+                "kategori": "Sınav"
+            },
+            {
+                "resim": "images/gallery/10.jpg",
+                "baslik": "Direksiyon Eğitim Alanı",
+                "kategori": "Direksiyon"
+            }
+        ],
+        "fiyat_ust": "Kurs Ücretlerimiz",
+        "fiyat_baslik": "<span class=\"theme_color\">Dönem</span> Fiyatlarımız",
+        "fiyatlar": [
+            {
+                "baslik": "B Sınıfı Ehliyet",
+                "eski_fiyat": "",
+                "fiyat": "Bilgi İçin Arayın",
+                "donem": "Dönemlik",
+                "ozellikler": [
+                    "Teorik Eğitim",
+                    "12 Saat Direksiyon",
+                    "E-Sınav Hazırlık Sistemi",
+                    "Ders Kitapları",
+                    "Sınav Kayıt İşlemleri"
+                ],
+                "buton_metin": "Başvur",
+                "buton_url": "basvuru"
+            },
+            {
+                "baslik": "A Sınıfı Motosiklet",
+                "eski_fiyat": "",
+                "fiyat": "Bilgi İçin Arayın",
+                "donem": "Dönemlik",
+                "ozellikler": [
+                    "Teorik Eğitim",
+                    "Uygulamalı Eğitim",
+                    "Güvenli Sürüş Teknikleri",
+                    "E-Sınav Hazırlık",
+                    "Sınav Kayıt İşlemleri"
+                ],
+                "buton_metin": "Başvur",
+                "buton_url": "basvuru"
+            },
+            {
+                "baslik": "SRC Belgeleri",
+                "eski_fiyat": "",
+                "fiyat": "Bilgi İçin Arayın",
+                "donem": "Dönemlik",
+                "ozellikler": [
+                    "SRC 1-2-3-4",
+                    "Uzman Eğitmen Kadrosu",
+                    "E-Sınav Hazırlık",
+                    "Ders Notları",
+                    "Belge Takibi"
+                ],
+                "buton_metin": "Başvur",
+                "buton_url": "basvuru"
+            }
+        ],
+        "haberler_ust": "Blog / Duyuru",
+        "haberler_baslik": "<span class=\"theme_color\">Son</span> Duyurular",
+        "haberler": [
+            {
+                "resim": "images/resource/youtube.jpg",
+                "gun": "1",
+                "baslik": "Yeni dönem kayıtlarımız başladı!",
+                "metin": "Kontenjanlarımız sınırlıdır, geç kalmayın..."
+            },
+            {
+                "resim": "images/resource/esinav.jpg",
+                "gun": "2",
+                "baslik": "E-Sınav sistemimiz yayında",
+                "metin": "Kursiyerlerimiz sınırsız deneme sınavı çözebilir..."
+            },
+            {
+                "resim": "images/resource/news-4.jpg",
+                "gun": "3",
+                "baslik": "Hafta sonu direksiyon grupları açıldı",
+                "metin": "Çalışanlar için hafta sonu programı oluşturduk..."
+            }
+        ]
+    }
+}

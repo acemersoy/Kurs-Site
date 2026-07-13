@@ -1,0 +1,12 @@
+{
+    "baslik": "Hakkımızda",
+    "sablon": "icerik",
+    "aktif": true,
+    "menude": true,
+    "sira": 2,
+    "bloklar": {
+        "ust_baslik": "Hakkımızda",
+        "govde": "<p>Kurumumuz, kurulduğu günden bu yana binlerce kursiyerini başarıyla ehliyetine ve mesleki belgesine kavuşturmuştur.</p><p>Alanında uzman eğitmen kadromuz, tam donanımlı dersliklerimiz, modern araç filomuz ve e-sınav hazırlık sistemimizle adaylarımızı hem teorik hem de uygulamalı sınavlara en iyi şekilde hazırlıyoruz.</p><p>Önceliğimiz her zaman güvenli sürüş bilinci kazandırmak ve kursiyerlerimizin sınavlarını ilk girişte geçmelerini sağlamaktır.</p>",
+        "resim": "images/resource/success-1.jpg"
+    }
+}
