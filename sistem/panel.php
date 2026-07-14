@@ -9,7 +9,20 @@ $basvurular = Basvuru::tumu();
 $sayfalar = Icerik::tumSayfalar();
 $formAyar = Basvuru::formAyarlari();
 $cfg = Baglam::$config;
-$renkler = ['default' => '#ff5e14', 'teal' => '#009688', 'green' => '#4caf50', 'aqua' => '#00bcd4', 'pink' => '#e91e63', 'orange' => '#ff9800', 'lime' => '#cddc39', 'red' => '#f44336'];
+// Tema paletleri (arac/tema_uret.py ile üretilir) — anahtar, css/color-themes/<ad>-theme.css dosyasına karşılık gelir
+$renkler = [
+    'default'     => '#e81b45',
+    'gece-mavisi' => '#1d4ed8',
+    'deniz'       => '#0369a1',
+    'zumrut'      => '#059669',
+    'orman'       => '#166534',
+    'nar'         => '#dc2626',
+    'gunbatimi'   => '#ea580c',
+    'mor'         => '#7c3aed',
+    'petrol'      => '#0f766e',
+    'bordo'       => '#9f1239',
+    'antrasit'    => '#334155',
+];
 $yeniSayisi = count(array_filter($basvurular, fn($b) => ($b['durum'] ?? '') === 'yeni'));
 ?><!DOCTYPE html>
 <html lang="tr">

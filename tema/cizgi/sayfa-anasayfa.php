@@ -105,7 +105,7 @@
 <!--End Success Section-->
 
 <!--Services Section Two-->
-<section class="services-section-two" style="background-image:url(<?= varlik('images/background/4.jpg') ?>)">
+<section class="services-section-two" style="background-image:url(<?= varlik('images/kurs/arkaplan-hizmetler.svg') ?>)">
     <div class="auto-container">
         <div class="sec-title centered">
             <div class="title"<?= dz('hizmetler_ust') ?>><?= ic('hizmetler_ust') ?></div>
@@ -118,7 +118,7 @@
                 <div class="inner-box">
                     <div class="upper-box">
                         <div class="icon-box">
-                            <span>&#10003;</span>
+                            <span><?= kurs_ikon($hizmet['ikon'] ?? 'direksiyon') ?></span>
                         </div>
                         <h3><a href="<?= taban_url() ?>/<?= h($hizmet['url'] ?? 'hizmetler') ?>"<?= dzl('hizmetler', $i) ?> data-dz-alan="baslik"><?= $hizmet['baslik'] ?? '' ?></a></h3>
                     </div>
@@ -214,7 +214,7 @@
 <!--End Default Section-->
 
 <!--Project Section Two (Galeri)-->
-<section class="project-section-two" style="background-image:url(<?= varlik('images/background/5.jpg') ?>)">
+<section class="project-section-two" style="background-image:url(<?= varlik('images/kurs/arkaplan-galeri.svg') ?>)">
     <div class="auto-container">
         <div class="project-tab">
             <div class="sec-title light">

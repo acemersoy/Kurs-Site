@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1100" width="1920" height="1100"><defs><linearGradient id="s3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141a2f"/><stop offset="1" stop-color="#27325c"/></linearGradient></defs><rect width="1920" height="1100" fill="url(#s3)"/><circle cx="1560" cy="220" r="300" fill="#27325c" opacity=".35"/><circle cx="1700" cy="160" r="60" fill="#f5a623" opacity=".85"/><g stroke="#3a4677" stroke-width="1" opacity=".35"><line x1="160" y1="0" x2="160" y2="1100"/><line x1="480" y1="0" x2="480" y2="1100"/><line x1="800" y1="0" x2="800" y2="1100"/><line x1="1120" y1="0" x2="1120" y2="1100"/><line x1="1440" y1="0" x2="1440" y2="1100"/><line x1="1760" y1="0" x2="1760" y2="1100"/></g><g transform="translate(1160,380)">
+      <rect x="0" y="0" width="560" height="360" rx="18" fill="#0f1526" stroke="#3a4677" stroke-width="3"/>
+      <rect x="34" y="40" width="330" height="22" rx="11" fill="#9aa3c0" opacity=".8"/>
+      <rect x="34" y="92" width="480" height="14" rx="7" fill="#3a4677"/>
+      <rect x="34" y="126" width="440" height="14" rx="7" fill="#3a4677"/>
+      <g font-family="Segoe UI, Arial" font-size="20" font-weight="700">
+        <circle cx="52" cy="192" r="16" fill="#f5a623"/><text x="46" y="199" fill="#20283f">A</text>
+        <rect x="84" y="182" width="240" height="18" rx="9" fill="#3a4677"/>
+        <circle cx="52" cy="244" r="16" fill="#3a4677"/><text x="46" y="251" fill="#9aa3c0">B</text>
+        <rect x="84" y="234" width="200" height="18" rx="9" fill="#3a4677"/>
+        <circle cx="52" cy="296" r="16" fill="#3a4677"/><text x="46" y="303" fill="#9aa3c0">C</text>
+        <rect x="84" y="286" width="270" height="18" rx="9" fill="#3a4677"/>
+      </g>
+      <rect x="230" y="360" width="100" height="46" fill="#0f1526"/>
+      <rect x="150" y="404" width="260" height="16" rx="8" fill="#0f1526"/>
+    </g>
+    <g transform="translate(980,300)">
+      <circle cx="0" cy="0" r="86" fill="#1d2647" stroke="#f5a623" stroke-width="8"/>
+      <line x1="0" y1="0" x2="0" y2="-52" stroke="#eef1fa" stroke-width="8" stroke-linecap="round"/>
+      <line x1="0" y1="0" x2="36" y2="18" stroke="#eef1fa" stroke-width="8" stroke-linecap="round"/>
+    </g></svg>

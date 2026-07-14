@@ -9,24 +9,28 @@
         "giris": "Kurumumuzda verilen tüm eğitimler MEB müfredatına uygun olarak, deneyimli eğitmenler eşliğinde yürütülür.",
         "hizmetler": [
             {
-                "resim": "images/gallery/7.jpg",
+                "resim": "images/kurs/galeri-1.svg",
                 "baslik": "B Sınıfı Ehliyet",
-                "metin": "Otomobil ehliyeti için teorik dersler, e-sınav hazırlık ve direksiyon eğitiminin tamamı kurumumuzda. Sınav güzergâhlarında bol pratik imkânı."
+                "metin": "Otomobil ehliyeti için teorik dersler, e-sınav hazırlık ve direksiyon eğitiminin tamamı kurumumuzda. Sınav güzergâhlarında bol pratik imkânı.",
+                "ikon": "araba"
             },
             {
-                "resim": "images/gallery/8.jpg",
+                "resim": "images/kurs/galeri-2.svg",
                 "baslik": "A / A1 / A2 Motosiklet",
-                "metin": "Motosiklet ehliyeti eğitimlerimiz güvenli sürüş teknikleri ve koruyucu ekipman bilinciyle birlikte verilir."
+                "metin": "Motosiklet ehliyeti eğitimlerimiz güvenli sürüş teknikleri ve koruyucu ekipman bilinciyle birlikte verilir.",
+                "ikon": "motosiklet"
             },
             {
-                "resim": "images/gallery/9.jpg",
+                "resim": "images/kurs/galeri-3.svg",
                 "baslik": "SRC Belgeleri",
-                "metin": "Yük ve yolcu taşımacılığı için SRC 1-2-3-4 mesleki yeterlilik eğitimleri ve sınav hazırlığı."
+                "metin": "Yük ve yolcu taşımacılığı için SRC 1-2-3-4 mesleki yeterlilik eğitimleri ve sınav hazırlığı.",
+                "ikon": "kamyon"
             },
             {
-                "resim": "images/gallery/10.jpg",
+                "resim": "images/kurs/galeri-4.svg",
                 "baslik": "Direksiyon Dersi",
-                "metin": "Ehliyeti olup direksiyona güveni olmayanlar için özel direksiyon dersleri ve sınava hazırlık paketleri."
+                "metin": "Ehliyeti olup direksiyona güveni olmayanlar için özel direksiyon dersleri ve sınava hazırlık paketleri.",
+                "ikon": "direksiyon"
             }
         ]
     }

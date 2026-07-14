@@ -1,5 +1,5 @@
 <?php /** 404 sayfası. */ ?>
-<section class="page-title" style="background-image:url(<?= varlik('images/background/8.jpg') ?>)">
+<section class="page-title" style="background-image:url(<?= varlik('images/kurs/arkaplan-baslik.svg') ?>)">
     <div class="auto-container">
         <div class="clearfix">
             <div class="pull-left"><h1>Sayfa Bulunamadı</h1></div>

@@ -1,5 +1,5 @@
 <?php /** İç sayfa başlık bandı — tüm alt sayfalarda ortak. */ ?>
-<section class="page-title" style="background-image:url(<?= varlik('images/background/8.jpg') ?>)">
+<section class="page-title" style="background-image:url(<?= varlik('images/kurs/arkaplan-baslik.svg') ?>)">
     <div class="auto-container">
         <div class="clearfix">
             <div class="pull-left">

@@ -167,6 +167,26 @@ function slug_uret(string $metin): string
     return trim($metin, '-');
 }
 
+/**
+ * Hizmet kartı ikonu — satır içi SVG döndürür.
+ * 1em boyut + currentColor: tema rengi ve yazı boyutuna otomatik uyar.
+ */
+function kurs_ikon(string $ad): string
+{
+    $yollar = [
+        'araba'      => '<path d="M5 11l1.6-4.2A2 2 0 0 1 8.5 5.5h7a2 2 0 0 1 1.9 1.3L19 11m-14 0h14m-14 0a2 2 0 0 0-2 2v4h2m14-6a2 2 0 0 1 2 2v4h-2m-14 0v1.5h2.5V17m11.5 0v1.5H19V17m-14 0h14M7.5 14h.01M16.5 14h.01" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+        'motosiklet' => '<path d="M5.5 17.5a2.8 2.8 0 1 0 0-5.6 2.8 2.8 0 0 0 0 5.6zm13 0a2.8 2.8 0 1 0 0-5.6 2.8 2.8 0 0 0 0 5.6zM5.5 14.7 9 9.5h4.5l2.5 5.2m-6-8.2h2.8l.9 3M14 6.5h2.5l1 2.5" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+        'kamyon'     => '<path d="M2.5 6.5h11v9h-11zM13.5 9.5h4l3 3.5v2.5h-7M5 18a1.8 1.8 0 1 0 0-3.6A1.8 1.8 0 0 0 5 18zm12 0a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6z" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+        'direksiyon' => '<circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7" fill="none"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/><path d="M3.6 12h5.9M14.5 12h5.9M12 14.5V20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>',
+        'monitor'    => '<rect x="3" y="4.5" width="18" height="12" rx="1.6" stroke="currentColor" stroke-width="1.7" fill="none"/><path d="M9 20h6m-3-3.5V20M7 9h6M7 12.2h8.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>',
+        'beyin'      => '<path d="M12 4.5a3 3 0 0 0-3 3v9a3 3 0 0 0 6 0v-9a3 3 0 0 0-3-3zM9 8.5H7.2A2.7 2.7 0 0 0 6 13.6M9 12.5H7.5M15 8.5h1.8A2.7 2.7 0 0 1 18 13.6M15 12.5h1.5" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+        'koni'       => '<path d="M10 5.5h4l3.5 12h-11zM8.8 12.5h6.4M4.5 17.5h15" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+        'belge'      => '<path d="M7 3.5h7l4 4v13H7zM14 3.5v4h4M10 12h5M10 15.5h5" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+    ];
+    $yol = $yollar[$ad] ?? $yollar['direksiyon'];
+    return '<svg viewBox="0 0 24 24" width="1em" height="1em" style="vertical-align:middle" aria-hidden="true">' . $yol . '</svg>';
+}
+
 /** JSON API yanıtı basıp çıkar. */
 function json_yanit(array $veri, int $kod = 200): never
 {

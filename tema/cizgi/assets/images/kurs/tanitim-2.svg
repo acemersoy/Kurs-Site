@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 468" width="384" height="468"><defs><linearGradient id="t2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2647"/><stop offset="1" stop-color="#27325c"/></linearGradient></defs><rect width="384" height="468" rx="0" fill="url(#t2)"/><g transform="translate(48,120)">
+      <path d="M20 200 Q20 150 44 140 L58 92 Q64 72 86 72 L202 72 Q224 72 230 92 L244 140 Q268 150 268 200 L268 236 Q268 252 252 252 L36 252 Q20 252 20 236 Z" fill="#f5a623"/>
+      <path d="M70 132 L80 96 Q82 88 92 88 L196 88 Q206 88 208 96 L218 132 Z" fill="#bdd2ee"/>
+      <rect x="34" y="196" width="52" height="26" rx="13" fill="#eef1fa"/>
+      <rect x="202" y="196" width="52" height="26" rx="13" fill="#eef1fa"/>
+      <rect x="104" y="204" width="80" height="34" rx="6" fill="#eef1fa"/>
+      <text x="144" y="229" text-anchor="middle" font-family="Segoe UI, Arial" font-size="22" font-weight="700" fill="#141a2f">SÜRÜCÜ</text>
+      <rect x="8" y="252" width="272" height="18" rx="9" fill="#10162a"/>
+    </g>
+    <text x="192" y="420" text-anchor="middle" font-family="Segoe UI, Arial" font-size="24" font-weight="600" fill="#eef1fa" opacity=".85">Güvenli sürüşün adresi</text></svg>

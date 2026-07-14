@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 231 108" width="231" height="108"><g font-family="Segoe UI, Arial">
+      <circle cx="54" cy="54" r="46" fill="#f5a623"/>
+      <circle cx="54" cy="54" r="38" fill="none" stroke="#eef1fa" stroke-width="3" stroke-dasharray="6 5"/>
+      <text x="54" y="66" text-anchor="middle" font-size="34" font-weight="800" fill="#141a2f">20</text>
+      <text x="118" y="46" font-size="26" font-weight="700" fill="#141a2f">YIL</text>
+      <text x="118" y="76" font-size="15" fill="#5b6480">deneyim</text>
+    </g></svg>

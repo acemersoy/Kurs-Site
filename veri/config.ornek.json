@@ -3,8 +3,8 @@
     "slogan": "Güvenli sürüşün adresi",
     "tema_adi": "cizgi",
     "tema_rengi": "default",
-    "logo": "images/logo.png",
-    "logo_kucuk": "images/logo-small.png",
+    "logo": "images/kurs/logo.svg",
+    "logo_kucuk": "images/kurs/logo-kucuk.svg",
     "telefon": "0 (312) 000 00 00",
     "whatsapp": "0 (500) 000 00 00",
     "eposta": "info@ornekkurs.com",
@@ -19,5 +19,6 @@
     "gokweb_url": "",
     "gokweb_anahtar": "",
     "esinav_url": "https://esinavtest.com",
-    "basvuru_eposta_bildirim": ""
+    "basvuru_eposta_bildirim": "",
+    "favicon": "images/kurs/favicon.svg"
 }

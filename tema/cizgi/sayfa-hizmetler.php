@@ -14,7 +14,7 @@
                         <img src="<?= gorsel_url($hizmet['resim'] ?? '') ?>" alt="" style="width:100%;border-radius:4px"<?= Baglam::$duzenlemeModu ? ' data-dzg="hizmetler" data-dzg-indeks="' . $i . '" data-dzg-alan="resim"' : '' ?> />
                     </figure>
                     <div class="upper-box">
-                        <div class="icon-box"><span>&#10003;</span></div>
+                        <div class="icon-box"><span><?= kurs_ikon($hizmet['ikon'] ?? 'direksiyon') ?></span></div>
                         <h3<?= dzl('hizmetler', $i) ?> data-dz-alan="baslik"><?= $hizmet['baslik'] ?? '' ?></h3>
                     </div>
                     <div class="text"<?= dzl('hizmetler', $i) ?> data-dz-alan="metin"><?= $hizmet['metin'] ?? '' ?></div>

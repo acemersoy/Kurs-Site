@@ -2,7 +2,7 @@
 /** Ana yerleşim — head, header, sayfa gövdesi ($sablonYolu), footer, betikler. */
 $sayfaBasligi = (Baglam::$sayfaSlug === 'anasayfa' ? '' : (Baglam::$sayfa['baslik'] ?? '') . ' | ') . config('site_adi');
 $menu = Icerik::menu();
-$temaRengi = preg_replace('/[^a-z]/', '', config('tema_rengi', 'default'));
+$temaRengi = preg_replace('/[^a-z\-]/', '', config('tema_rengi', 'default')) ?: 'default';
 ?><!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -117,7 +117,7 @@ $temaRengi = preg_replace('/[^a-z]/', '', config('tema_rengi', 'default'));
     <?php require $sablonYolu; ?>
 
     <!--Call To Action Two-->
-    <section class="call-to-action-section-two" style="background-image:url(<?= varlik('images/background/7.jpg') ?>)">
+    <section class="call-to-action-section-two" style="background-image:url(<?= varlik('images/kurs/arkaplan-cta.svg') ?>)">
         <div class="auto-container">
             <div class="row clearfix">
                 <div class="column col-md-7 col-sm-12 col-xs-12">
@@ -133,7 +133,7 @@ $temaRengi = preg_replace('/[^a-z]/', '', config('tema_rengi', 'default'));
     </section>
 
     <!--Footer Style Two-->
-    <footer class="footer-style-two" style="background-image:url(<?= varlik('images/background/6.jpg') ?>)">
+    <footer class="footer-style-two" style="background-image:url(<?= varlik('images/kurs/arkaplan-footer.svg') ?>)">
         <div class="auto-container">
 
             <!--Upper Box-->
