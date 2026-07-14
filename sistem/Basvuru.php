@@ -166,10 +166,11 @@ final class Basvuru
         $govde = json_encode([
             'kaynak'   => 'tanitim-sitesi',
             'basvuru'  => $basvuru['veri'],
-            'evraklar' => array_map(
+            // array_values: JSON'da nesne değil liste olmalı (GokWeb List<> bağlaması)
+            'evraklar' => array_values(array_map(
                 fn($yol) => ['ad' => basename($yol), 'icerik' => base64_encode(file_get_contents(KOK . '/' . $yol))],
                 $basvuru['evraklar']
-            ),
+            )),
         ], JSON_UNESCAPED_UNICODE);
 
         $ch = curl_init($url . '/api/basvuru');

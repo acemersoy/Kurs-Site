@@ -43,8 +43,17 @@ function config_kaydet(array $config): void
 /** JSON dosyasını atomik yazar (yarım dosya kalmasın). */
 function json_yaz(string $yol, array $veri): void
 {
+    // JSON_INVALID_UTF8_SUBSTITUTE: bozuk bayt tüm kaydı düşürmesin (yerine U+FFFD yazılır)
+    $json = json_encode($veri, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_INVALID_UTF8_SUBSTITUTE);
+    if ($json === false) {
+        error_log('json_yaz: kodlama hatası (' . json_last_error_msg() . '): ' . $yol);
+        return; // mevcut dosyayı boş içerikle ezme
+    }
     $gecici = $yol . '.tmp';
-    file_put_contents($gecici, json_encode($veri, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT), LOCK_EX);
+    if (file_put_contents($gecici, $json, LOCK_EX) === false) {
+        error_log('json_yaz: geçici dosya yazılamadı: ' . $gecici);
+        return;
+    }
     rename($gecici, $yol);
 }
 
