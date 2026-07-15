@@ -7,35 +7,35 @@
     "bloklar": {
         "slider": [
             {
-                "resim": "images/kurs/slider-1.svg",
+                "resim": "images\/kurs\/slider-1.svg",
                 "ust_baslik": "Örnek Sürücü Kursu",
-                "baslik": "<span class=\"theme_color\">B Sınıfı</span> Ehliyet",
+                "baslik": "<span class=\"theme_color\">B Sınıfı<\/span> Ehliyet",
                 "alt_metin": "Deneyimli eğitmenler, modern araç filosu",
                 "buton_metin": "Hemen Başvur",
                 "buton_url": "basvuru"
             },
             {
-                "resim": "images/kurs/slider-2.svg",
+                "resim": "images\/kurs\/slider-2.svg",
                 "ust_baslik": "Örnek Sürücü Kursu",
-                "baslik": "<span class=\"theme_color\">SRC</span> Belgeleri",
+                "baslik": "<span class=\"theme_color\">SRC<\/span> Belgeleri",
                 "alt_metin": "SRC 1-2-3-4 eğitimlerinde uzman kadro",
                 "buton_metin": "Hemen Başvur",
                 "buton_url": "basvuru"
             },
             {
-                "resim": "images/kurs/slider-3.svg",
+                "resim": "images\/kurs\/slider-3.svg",
                 "ust_baslik": "Örnek Sürücü Kursu",
-                "baslik": "<span class=\"theme_color\">E-Sınav</span> Hazırlık",
+                "baslik": "<span class=\"theme_color\">E-Sınav<\/span> Hazırlık",
                 "alt_metin": "Gerçek sınav formatında sınırsız deneme",
                 "buton_metin": "Deneme Sınavına Gir",
                 "buton_url": "e-sinav"
             }
         ],
-        "tanitim_resim_buyuk": "images/kurs/tanitim-1.svg",
-        "tanitim_resim_kucuk": "images/kurs/tanitim-2.svg",
+        "tanitim_resim_buyuk": "images\/kurs\/tanitim-1.svg",
+        "tanitim_resim_kucuk": "yukleme\/20260714-140749-c701a0a5.webp",
         "tanitim_ust": "Örnek Sürücü Kursu",
-        "tanitim_yil_gorsel": "images/kurs/rozet-yil.svg",
-        "tanitim_yil_metin": "20 Yıldır<strong>Sizlerle</strong><span>Birlikteyiz</span>",
+        "tanitim_yil_gorsel": "images\/kurs\/rozet-yil.svg",
+        "tanitim_yil_metin": "20 Yıldır<strong>Sizlerle<\/strong><span>Birlikteyiz<\/span>",
         "tanitim_metin": "Kurumumuz, ilk günden bu yana binlerce kursiyerini başarıyla ehliyetine kavuşturdu. Alanında uzman eğitmen kadromuz, tam donanımlı dersliklerimiz ve modern araç filomuzla sizi hem teorik hem de direksiyon sınavına en iyi şekilde hazırlıyoruz.",
         "sayaclar": [
             {
@@ -56,7 +56,7 @@
             }
         ],
         "hizmetler_ust": "Sunduğumuz Eğitimler ve Hizmetler",
-        "hizmetler_baslik": "<span class=\"theme_color\">Eğitimlerimiz</span>",
+        "hizmetler_baslik": "<span class=\"theme_color\">Eğitimlerimiz<\/span>",
         "hizmetler": [
             {
                 "baslik": "B Sınıfı Ehliyet",
@@ -65,7 +65,7 @@
                 "ikon": "araba"
             },
             {
-                "baslik": "A / A1 / A2 Motosiklet",
+                "baslik": "A \/ A1 \/ A2 Motosiklet",
                 "metin": "Motosiklet ehliyeti eğitimleri güvenli sürüş teknikleriyle birlikte.",
                 "url": "hizmetler",
                 "ikon": "motosiklet"
@@ -96,7 +96,7 @@
             }
         ],
         "sss_ust": "Sen de soru sor...",
-        "sss_baslik": "<span class=\"theme_color\">Soru</span> Cevap",
+        "sss_baslik": "<span class=\"theme_color\">Soru<\/span> Cevap",
         "sss": [
             {
                 "soru": "Ehliyet almak için hangi evraklar gerekli?",
@@ -112,53 +112,53 @@
             }
         ],
         "yorumlar_ust": "Referans",
-        "yorumlar_baslik": "<span class=\"theme_color\">Kursiyerlerimiz</span> Neler Söylüyor",
+        "yorumlar_baslik": "<span class=\"theme_color\">Kursiyerlerimiz<\/span> Neler Söylüyor",
         "yorumlar": [
             {
                 "metin": "Hem teorik derslerde hem direksiyonda çok ilgililerdi. İlk girişimde ehliyetimi aldım, herkese tavsiye ederim.",
-                "resim": "images/kurs/avatar-1.svg",
+                "resim": "images\/kurs\/avatar-1.svg",
                 "ad": "Ayşe K.",
                 "unvan": "B Sınıfı Kursiyeri"
             },
             {
                 "metin": "SRC belgemi buradan aldım. Ders programı çalışma saatlerime göre ayarlandı, sınav hazırlık sistemi çok faydalıydı.",
-                "resim": "images/kurs/avatar-2.svg",
+                "resim": "images\/kurs\/avatar-2.svg",
                 "ad": "Mehmet D.",
                 "unvan": "SRC 4 Kursiyeri"
             },
             {
                 "metin": "Direksiyon korkumu bu kursta yendim. Sabırlı eğitmenlerim sayesinde sınavı ilk seferde geçtim.",
-                "resim": "images/kurs/avatar-3.svg",
+                "resim": "images\/kurs\/avatar-3.svg",
                 "ad": "Zeynep A.",
                 "unvan": "B Sınıfı Kursiyeri"
             }
         ],
         "galeri_ust": "Bizimle bağlantıda kalın.",
-        "galeri_baslik": "<span class=\"theme_color\">Kurumumuzdan</span> Kareler",
+        "galeri_baslik": "<span class=\"theme_color\">Kurumumuzdan<\/span> Kareler",
         "galeri": [
             {
-                "resim": "images/kurs/galeri-1.svg",
+                "resim": "images\/kurs\/galeri-1.svg",
                 "baslik": "Modern Dersliklerimiz",
                 "kategori": "Eğitim"
             },
             {
-                "resim": "images/kurs/galeri-2.svg",
+                "resim": "images\/kurs\/galeri-2.svg",
                 "baslik": "Araç Filomuz",
                 "kategori": "Direksiyon"
             },
             {
-                "resim": "images/kurs/galeri-3.svg",
+                "resim": "images\/kurs\/galeri-3.svg",
                 "baslik": "E-Sınav Salonumuz",
                 "kategori": "Sınav"
             },
             {
-                "resim": "images/kurs/galeri-4.svg",
+                "resim": "images\/kurs\/galeri-4.svg",
                 "baslik": "Direksiyon Eğitim Alanı",
                 "kategori": "Direksiyon"
             }
         ],
         "fiyat_ust": "Kurs Ücretlerimiz",
-        "fiyat_baslik": "<span class=\"theme_color\">Dönem</span> Fiyatlarımız",
+        "fiyat_baslik": "<span class=\"theme_color\">Dönem<\/span> Fiyatlarımız",
         "fiyatlar": [
             {
                 "baslik": "B Sınıfı Ehliyet",
@@ -206,23 +206,23 @@
                 "buton_url": "basvuru"
             }
         ],
-        "haberler_ust": "Blog / Duyuru",
-        "haberler_baslik": "<span class=\"theme_color\">Son</span> Duyurular",
+        "haberler_ust": "Blog \/ Duyuru",
+        "haberler_baslik": "<span class=\"theme_color\">Son<\/span> Duyurular",
         "haberler": [
             {
-                "resim": "images/kurs/duyuru-1.svg",
+                "resim": "images\/kurs\/duyuru-1.svg",
                 "gun": "1",
                 "baslik": "Yeni dönem kayıtlarımız başladı!",
                 "metin": "Kontenjanlarımız sınırlıdır, geç kalmayın..."
             },
             {
-                "resim": "images/kurs/duyuru-2.svg",
+                "resim": "images\/kurs\/duyuru-2.svg",
                 "gun": "2",
                 "baslik": "E-Sınav sistemimiz yayında",
                 "metin": "Kursiyerlerimiz sınırsız deneme sınavı çözebilir..."
             },
             {
-                "resim": "images/kurs/duyuru-3.svg",
+                "resim": "images\/kurs\/duyuru-3.svg",
                 "gun": "3",
                 "baslik": "Hafta sonu direksiyon grupları açıldı",
                 "metin": "Çalışanlar için hafta sonu programı oluşturduk..."
